@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CLVB Fair 2026 - Register</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="DLSU Logo">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="schedule.html">Schedule</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="registration-container">
+
+    <section class="registration-intro">
+
+      <h1>
+        Be part of the
+        <span>ISCP CLVB Fair!</span>
+      </h1>
+
+      <p>
+        Fill out the form and complete your registration
+        to join the event.
+      </p>
+
+      <div class="countdown-container">
+
+        <h2>Event Starts In:</h2>
+
+        <div class="countdown-timer">
+
+          <div class="countdown-box">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+
+          <div class="countdown-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+
+          <div class="countdown-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+
+          <div class="countdown-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="registration-form-container">
+
+      <h2>Registration Form</h2>
+
+      <p class="form-description">
+        Please complete all required fields.
+      </p>
+
+      <form class="registration-form" id="registrationForm" novalidate>
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="studentID">Student ID</label>
+
+          <input type="text" id="studentID" name="studentID" placeholder="Enter your student ID" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="course">College / Course</label>
+
+          <input type="text" id="course" name="course" placeholder="Enter your college or course" required>
+        </div>
+
+        <p id="errorMessage" class="error-message" role="alert"></p>
+
+        <button type="submit" class="registration-submit">
+          Submit Registration
+        </button>
+
+        <div id="successMessage" class="success-message" role="status" aria-live="polite"></div>
+
+      </form>
+
+    </section>
+
+  </main>
+  <footer>
+    <h3>ISCP CLVB Fair 2026</h3>
+    <p>ENJOY * EXPLORE * EXPERIENCE</p>
+  </footer>
+
+</body>
+
+</html>
